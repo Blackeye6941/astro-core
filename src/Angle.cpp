@@ -3,11 +3,11 @@
 Angle Angle::fromDeg(double value){
 	Angle a;
 	double deg = value * std::numbers::pi / 180.0;
-	a.radians = deg;
+	a.radian = deg;
 	return a;
 }
 Angle Angle::fromRad(double value){
 	Angle a;
-	a.radians = value;
+	a.radian = value;
 	return a;
 }
