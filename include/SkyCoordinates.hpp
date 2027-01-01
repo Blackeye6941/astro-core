@@ -6,4 +6,4 @@ struct SkyCoordinates {
 	Angle dec;
 };
 
-Angle AngularSeperation(const SkyCoordinates& a, const SkyCoordinates& b) noexcept;
+Angle angularSeparation(const SkyCoordinates& a, const SkyCoordinates& b) noexcept;
